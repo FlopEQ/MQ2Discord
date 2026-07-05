@@ -1,0 +1,4 @@
+asio
+sleepy-discord
+yaml-cpp
+curl[non-http,ssl]
